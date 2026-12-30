@@ -1,0 +1,81 @@
+[
+  {
+    "qa_id": "legal_congbao_14310_chunk85__qa1",
+    "chunk_id": "legal_congbao_14310_chunk85",
+    "doc_id": "legal_congbao_14310",
+    "domain": "legal",
+    "content": "4. Người hoạt động không chuyên trách ở thôn, tổ dân phố nghỉ do sắp xếp, tổ chức lại thôn, tổ dân phố được hưởng chế độ, chính sách theo quy định của Chính phủ về tinh giản biên chế.",
+    "question": "Người hoạt động không chuyên trách ở thôn, tổ dân phố nghỉ việc do sắp xếp, tổ chức lại sẽ được hưởng chế độ như thế nào?",
+    "answer": "Người hoạt động không chuyên trách ở thôn, tổ dân phố nghỉ do sắp xếp, tổ chức lại thôn, tổ dân phố được hưởng chế độ, chính sách theo quy định của Chính phủ về tinh giản biên chế.",
+    "label": "no_hallucination",
+    "span_label": [],
+    "fixed_answer": "Người hoạt động không chuyên trách ở thôn, tổ dân phố nghỉ do sắp xếp, tổ chức lại thôn, tổ dân phố được hưởng chế độ, chính sách theo quy định của Chính phủ về tinh giản biên chế."
+  },
+  {
+    "qa_id": "legal_congbao_19364_chunk18__qa3",
+    "chunk_id": "legal_congbao_19364_chunk18",
+    "doc_id": "legal_congbao_19364",
+    "domain": "legal",
+    "content": "2. Trường hợp điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên có quy định khác với quy định của Luật này thì áp dụng theo quy định của điều ước quốc tế đó.",
+    "question": "Khi nào thì quy định của điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên được ưu tiên hơn quy định của Luật này?",
+    "answer": "Quy định của điều ước quốc tế mà Việt Nam là thành viên sẽ được ưu tiên hơn Luật này khi điều ước đó có quy định bổ sung cho Luật.",
+    "label": "intrinsic_hallucination",
+    "span_label": [
+      {
+        "span": "có quy định bổ sung",
+        "label": "contradicted",
+        "evidence": "2. Trường hợp điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên có quy định khác với quy định của Luật này thì áp dụng theo quy định của điều ước quốc tế đó.",
+        "diagnosis": "circumstance_error",
+        "repair_action": "replace_span"
+      }
+    ],
+    "fixed_answer": "Khi điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên có quy định khác với quy định của Luật này."
+  },
+  {
+    "qa_id": "legal_congbao_49441_chunk52__qa3",
+    "chunk_id": "legal_congbao_49441_chunk52",
+    "doc_id": "legal_congbao_49441",
+    "domain": "legal",
+    "content": "2. Mọi hoạt động đăng nhập, truy cập, khai thác và quản trị hệ thống phải được ghi nhận nhật ký truy cập để phục vụ giám sát, kiểm tra, truy vết và xử lý sự cố an ninh mạng.",
+    "question": "Nhật ký truy cập được tạo ra nhằm mục đích gì trong quản trị hệ thống?",
+    "answer": "Nhật ký truy cập được tạo ra để phục vụ giám sát, kiểm tra, truy vết và xử lý sự cố an ninh mạng, và được lưu trữ trong ít nhất 12 tháng.",
+    "label": "extrinsic_hallucination",
+    "span_label": [
+      {
+        "span": "và được lưu trữ trong ít nhất 12 tháng",
+        "label": "unsupported",
+        "evidence": null,
+        "diagnosis": "unsupported_addition",
+        "repair_action": "delete_span"
+      }
+    ],
+    "fixed_answer": "Nhật ký truy cập được tạo ra để phục vụ giám sát, kiểm tra, truy vết và xử lý sự cố an ninh mạng."
+  },
+  {
+    "qa_id": "medical_suckhoedoisong_89903_chunk11__qa1",
+    "chunk_id": "medical_suckhoedoisong_89903_chunk11",
+    "doc_id": "medical_suckhoedoisong_89903",
+    "domain": "medical",
+    "content": "- Uống nhiều nước. Mất nước có thể làm cho các triệu chứng của jet lag tồi tệ hơn. Tránh uống rượu và caffeine, vì những thứ này có thể gây ra tình trạng mất nước và ảnh hưởng đến giấc ngủ.",
+    "question": "Cafein có gây ra tình trạng mất nước và ảnh hưởng đến giấc ngủ khi bị jet lag không?",
+    "answer": "Caffeine có trong cà phê và trà xanh có thể gây mất nước và ảnh hưởng đến giấc ngủ, nhưng lại giúp giảm các triệu chứng jet lag.",
+    "label": "mixed_hallucination",
+    "span_label": [
+      {
+        "span": "giúp giảm các triệu chứng jet lag",
+        "label": "contradicted",
+        "evidence": "Mất nước có thể làm cho các triệu chứng của jet lag tồi tệ hơn.",
+        "diagnosis": "predicate_error",
+        "repair_action": "replace_span"
+      },
+      {
+        "span": "có trong cà phê và trà xanh",
+        "label": "unsupported",
+        "evidence": null,
+        "diagnosis": "unsupported_addition",
+        "repair_action": "delete_span"
+      }
+    ],
+    "fixed_answer": "Có. Caffeine có thể gây mất nước và ảnh hưởng đến giấc ngủ, khiến các triệu chứng jet lag tồi tệ hơn."
+  }
+]

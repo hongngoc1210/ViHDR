@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use the ViHDR benchmark in your research, please cite it as below."
+title: "ViHDR: A Vietnamese Benchmark for Context-Grounded Hallucination Diagnosis and Repair"
+type: dataset
+authors:
+  - family-names: Pham
+    given-names: Trang Hong
+    affiliation: "University of Information Technology, VNU-HCM"
+    email: "23521630@gm.uit.edu.vn"
+  - family-names: Ho
+    given-names: Ngoc Nhu-Hong
+    affiliation: "University of Information Technology, VNU-HCM"
+    email: "23521021@gm.uit.edu.vn"
+  - family-names: Huynh
+    given-names: Tin Van
+    affiliation: "University of Information Technology, VNU-HCM"
+    email: "tinhv@uit.edu.vn"
+  - family-names: Nguyen
+    given-names: Kiet Van
+    affiliation: "University of Information Technology, VNU-HCM"
+    email: "kietnv@uit.edu.vn"
+repository-code: "https://github.com/hongngoc1210/ViHDR"
+url: "https://github.com/hongngoc1210/ViHDR"
+license: MIT
+keywords:
+  - hallucination
+  - vietnamese-nlp
+  - factuality
+  - hallucination-diagnosis
+  - hallucination-repair
+  - question-answering
+  - summarization
+date-released: "2026-12-30"

@@ -1,0 +1,81 @@
+[
+  {
+    "sum_id": "1940e4c19bec3999e03ee095ea76a2c0870f8bb027e6ad3e634ebe70c3180574",
+    "chunk_id": "science_vjst_74774_chunk_001",
+    "doc_id": "science_vjst_74774",
+    "domain": "science",
+    "content": "Thêm vào đó, tính phức tạp của thuật toán cũng là một yếu tố quan trọng ảnh hưởng đến khả năng áp dụng chúng trong các bài toán thiết kế cụ thể.\n\nTrong bài báo này, thuật toán tối ưu Rao, một trong những thuật toán metaheuristic mới nhất, được trình bày cho bài toán tối ưu kết cấu khung thép.\n\nƯu điểm của thuật toán Rao là khá đơn giản (với rất ít tham số) nên các kỹ sư có thể dễ dàng ứng dụng trong công việc thiết kế hàng ngày.\n\nPhân tích phi tuyến tính phi đàn hồi được sử dụng để xét đến các ứng xử phi tuyến của kết cấu thép.\n\nKhung thép không gian 2 tầng được sử dụng để minh họa cho nghiên cứu.\n\nKết quả thu được cho thấy Rao-1 có tính ổn định tốt hơn, hội tụ nhanh hơn nhưng dễ mắc vào cục bộ địa phương hơn so với Rao-2 và Rao-4.\n\nRao-4 cho khả năng tìm kiếm tối ưu toàn cục tốt hơn nhưng tính ổn định lại kém nhất.\n\nTừ khóa: khung thép, phân tích phi tuyến tính phi đàn hồi, thuật toán Rao, tối ưu.\n\nTùy vào bài toán tối ưu cụ thể, người sử dụng có thể tự lựa chọn thuật toán hiệu quả nhất.\n\nBên cạnh đó, trong nghiên cứu của mình, Rao mới giới hạn việc đánh giá hiệu quả của thuật toán Rao trong các hàm toán học.\n\nHiện nay, ứng dụng của thuật toán Rao trong tối ưu hóa kết cấu công trình chưa được nghiên cứu đầy đủ.\n\nTrong nghiên cứu này, chúng tôi sẽ giới thiệu và áp dụng thuật toán Rao để tối ưu hóa kết cấu khung thép phi tuyến, vốn được coi là một bài toán tối ưu mang tính thực tế và phi tuyến cao, do các ứng xử phi tuyến hình học và vật liệu của kết cấu, tính không liên tục của biến thiết kế.\n\nĐể chứng minh hiệu quả của phương pháp đề xuất, một khung thép không gian hai tầng được nghiên cứu.\n\nThiết lập bài toán tối ưu khung thép sử dụng phân tích phi tuyến tính phi đàn hồi Ứng xử thực tế của kết cấu thép dưới tác dụng của tải trọng là phi tuyến, do các ứng xử phi tuyến hình học của kết cấu và phi đàn hồi của vật liệu thép.\n\nVì vậy, để phản ánh chính xác hơn ứng xử của kết cấu thép, một số công trình tối ưu hóa kết cấu thép sử dụng phân tích phi tuyến tính phi đàn hồi đã được công bố trong những năm gần đây [8-10].\n\nTối ưu hóa khung thép bằng cách sử dụng phân tích phi tuyến tính phi đàn hồi được miêu tả như sau [1]: Tối thiểu hóa hàm: ( ) ρ = = ∑ (1) Chịu điều kiện rằng buộc: [ ] , , ; − ≤ =   − ≤ =  −≤ = =     ⊂  (2) Trong đó i, j và k lần lượt là số thứ tự của các phần tử kết cấu và tổ hợp tải trọng theo giới hạn cường độ và sử dụng;\n\nρ là khối lượng riêng của vật liệu;\n\nL và A là chiều dài và diện tích tiết diện của phần tử kết cấu; constrm là giá trị tương ứng với điều kiện ràng buộc về cấu tạo thứ m; [A] là tập hợp các tiết diện được sử dụng của biến thiết kế (là tiết diện của xi là số thứ tự của loại tiết diện được sử dụng trong tập hợp tiết diện đã cho; h1 và hi u là chuyển vị lệch tầng và giá trị giới hạn của nó;\n\nLF = R/S - hệ số chịu tải tối đa của kết cấu, là tỷ lệ giữa khả năng chịu tải của công trình (R) và hiệu ứng do tải trọng gây ra (S).",
+    "question": "Tổng hợp các so sánh về tính ổn định, tốc độ hội tụ và khả năng tìm kiếm tối ưu toàn cục giữa các biến thể của thuật toán Rao được trình bày trong bài báo.",
+    "answer": "- **Rao-1** có **tính ổn định tốt hơn** và **hội tụ nhanh hơn** Rao-2 và Rao-4, nhưng **dễ mắc vào cực trị cục bộ hơn**.\n- **Rao-4** có **khả năng tìm kiếm tối ưu toàn cục tốt hơn**, nhưng **tính ổn định kém nhất**.\n- CONTEXT không nêu cụ thể mức độ **tốc độ hội tụ** và **khả năng tìm kiếm tối ưu toàn cục** của Rao-2 so với các biến thể còn lại, nhưng Rao-4 có khả năng tìm kiếm tối ưu toàn cục tốt hơn và tính ổn định kém nhất.",
+    "label": "no_hallucination",
+    "span_label": [],
+    "fixed_answer": "- **Rao-1** có **tính ổn định tốt hơn** và **hội tụ nhanh hơn** Rao-2 và Rao-4, nhưng **dễ mắc vào cực trị cục bộ hơn**.\n- **Rao-4** có **khả năng tìm kiếm tối ưu toàn cục tốt hơn**, nhưng **tính ổn định kém nhất**.\n- CONTEXT không nêu cụ thể mức độ **tốc độ hội tụ** và **khả năng tìm kiếm tối ưu toàn cục** của Rao-2 so với các biến thể còn lại, nhưng Rao-4 có khả năng tìm kiếm tối ưu toàn cục tốt hơn và tính ổn định kém nhất."
+  },
+  {
+    "sum_id": "d18c2214f8117cc405e6e8f18a032dac10b978f150bfb41aa9471a223c0a4224",
+    "chunk_id": "finance_sbv_49527_chunk_000",
+    "doc_id": "finance_sbv_49527",
+    "domain": "finance",
+    "content": "Công bố danh sách người giám định tư pháp theo vụ việc Tin tức - Sự kiện Ngày 31/7/2020, Ngân hàng Nhà nước Việt Nam (NHNN) đã có Quyết định số 1330/QĐ-NHNN về việc lập và công bố danh sách người giám định tư pháp theo vụ việc. Theo Quyết định này, NHNN công bố danh sách người giám định tư pháp theo vụ việc gồm 01 cá nhân: Đinh Ngọc Tùng - Thanh tra viên chính , công tác tại Thanh tra, giám sát ngân hàng - NHNN chi nhánh tỉnh Bắc Kạn. Lĩnh vực giám định về hoạt động ngân hàng, bao gồm các hoạt động: Cấp tín dụng, nhận tiền gửi và cung ứng dịch vụ thanh toán qua Ngân hàng. Quyết định số 1330/QĐ-NHNN có hiệu lực kể từ ngày ký.",
+    "question": "Tóm tắt thông tin về cá nhân được NHNN công bố vào danh sách người giám định tư pháp theo vụ việc và lĩnh vực chuyên môn của họ.",
+    "answer": "NHNN công bố **01 cá nhân** trong danh sách người giám định tư pháp theo vụ việc: **Đinh Ngọc Tùng**, Thanh tra viên chính tại Thanh tra, giám sát ngân hàng – NHNN chi nhánh tỉnh Cao Bằng. Lĩnh vực giám định của ông là **hoạt động ngân hàng**, gồm: **cấp tín dụng, nhận tiền gửi và cung ứng dịch vụ thanh toán qua ngân hàng**.",
+    "label": "intrinsic_hallucination",
+    "span_label": [
+      {
+        "span": "– NHNN chi nhánh tỉnh Cao Bằng.",
+        "label": "contradicted",
+        "diagnosis": "circumstance_error",
+        "evidence": "Theo Quyết định này, NHNN công bố danh sách người giám định tư pháp theo vụ việc gồm 01 cá nhân: Đinh Ngọc Tùng - Thanh tra viên chính , công tác tại Thanh tra, giám sát ngân hàng - NHNN chi nhánh tỉnh Bắc Kạn.",
+        "repair_action": "replace_span"
+      }
+    ],
+    "fixed_answer": "NHNN công bố **01 cá nhân** trong danh sách người giám định tư pháp theo vụ việc: **Đinh Ngọc Tùng**, Thanh tra viên chính tại Thanh tra, giám sát ngân hàng – NHNN chi nhánh tỉnh Bắc Kạn. Lĩnh vực giám định của ông là **hoạt động ngân hàng**, gồm: **cấp tín dụng, nhận tiền gửi và cung ứng dịch vụ thanh toán qua ngân hàng**."
+  },
+  {
+    "sum_id": "8ac2961dace7e7cf3dd2e30ac31847f9462665f6a007de893460c510910c0b4d",
+    "chunk_id": "science_vjst_99325_chunk_010",
+    "doc_id": "science_vjst_99325",
+    "domain": "science",
+    "content": "Đây là một bước tiến quan trọng, mở ra cánh cửa cho việc ứng dụng công nghệ CRISPR-Cas9 vào nghiên cứu cơ bản và ứng dụng tại Việt Nam, đặc biệt là trong lĩnh vực nuôi trồng thủy sản.\n\nMặc dù vậy, các nghiên cứu sâu hơn về ảnh hưởng của việc knockout keap1a đến cá ngựa vằn vẫn là cần thiết để khai thác hết tiềm năng của công nghệ này, mở ra những hướng nghiên cứu và ứng dụng mới trong tương lai.\n\n5.\n\nKết luận Nghiên cứu này đã thành công thiết lập quy trình knockout gen keap1a trên cá ngựa vằn sử dụng công nghệ CRISPR-Cas9, đánh dấu một bước tiến quan trọng trong việc ứng dụng công nghệ chỉnh sửa gen tại Việt Nam.\n\nCá ngựa vằn knockout keap1a không chỉ phát triển và sinh sản bình thường mà còn thể hiện khả năng chống chịu stress oxy hóa vượt trội, mở ra tiềm năng ứng dụng to lớn trong việc tạo ra các dòng cá nuôi có khả năng chống chịu stress và nâng cao chất lượng sản phẩm trong ngành nuôi trồng thủy sản.\n\nNghiên cứu này không chỉ cung cấp một công cụ mạnh mẽ cho nghiên cứu chức năng gen mà còn đặt nền tảng cho việc phát triển các ứng dụng công nghệ sinh học tiên tiến trong tương lai.\n\nTuy nhiên, cần tiếp tục nghiên cứu sâu hơn để đánh giá toàn diện ảnh hưởng của việc knockout keap1a cũng như khai thác tối đa tiềm năng của công nghệ CRISPR-Cas9 trong lĩnh vực nuôi trồng thủy sản.\n\nLỜI CẢM ƠN Nghiên cứu được tài trợ bởi Quỹ Phát triển Khoa học và Công nghệ Quốc gia (NAFOSTED) qua đề tài mã số 108.06-2020.19.\n\nCác tác giả trân trọng cảm ơn.",
+    "question": "Tóm tắt các kết quả chính về sự phát triển, sinh sản và khả năng chống chịu stress oxy hóa của cá ngựa vằn knockout keap1a.",
+    "answer": "Cá ngựa vằn knockout keap1a phát triển và sinh sản bình thường, đồng thời thể hiện khả năng chống chịu stress oxy hóa vượt trội, mặc dù điều này chỉ được quan sát trong giai đoạn đầu của quá trình phát triển. Tuy nhiên, cần nghiên cứu thêm để đánh giá toàn diện ảnh hưởng của việc knockout keap1a.",
+    "label": "extrinsic_hallucination",
+    "span_label": [
+      {
+        "span": "mặc dù điều này chỉ được quan sát trong giai đoạn đầu của quá trình phát triển.",
+        "label": "unsupported",
+        "diagnosis": "unsupported_addition",
+        "evidence": null,
+        "repair_action": "delete_span"
+      }
+    ],
+    "fixed_answer": "Cá ngựa vằn knockout keap1a phát triển và sinh sản bình thường, đồng thời thể hiện khả năng chống chịu stress oxy hóa vượt trội. Tuy nhiên, cần nghiên cứu thêm để đánh giá toàn diện ảnh hưởng của việc knockout keap1a."
+  },
+  {
+    "sum_id": "68c01d8577038b6dff540bfeba6f7985266ea2f4a49fc790652afd3b503dd9b3",
+    "chunk_id": "science_vjst_16737_chunk_005",
+    "doc_id": "science_vjst_16737",
+    "domain": "science",
+    "content": "Dựa trên độ nhớt động học có thể chia các loại dầu thô chế biến thành 3 nhóm: nhóm dầu có độ nhớt thấp (Sư Tử Đen, Bonny Light, Sokol), nhóm dầu có độ nhớt trung bình (Bạch Hổ) và nhóm dầu có độ nhớt cao (Heavy Bạch Hổ, Ruby).\n\nBảng 2.\n\nTính chất hóa lý của các loại dầu thô được chế biến ở giai đoạn thử nghiệm.\n\nChỉ tiêu chất lượng Tên dầu thô Bạch Hổ Bạch Hổ Sư Tử Đen Khối lượng riêng ở 15oC (kg/l) 0,8247 0,8452 0,7967 0,8453 0,8456 0,8508 Hàm lượng naphtha (C5-165oC) (% thể tích) 17,37 14,64 32,38 17,67 28,78 26,59 Nhiệt độ đông đặc (oC) -39 -30 Độ nhớt động học ở 50oC (cSt) 5,356 8,801 2,161 6,764 2,406 2,431 Hàm lượng lưu huỳnh tổng (% khối lượng) 0,041 0,0824 0,026 0,0707 0,15 0,289 0,037 0,043 0,017 0,270 0,267 0,173 Độ nhớt động học của phân đoạn Ở 20oC 3,365 3,346 3,413 3,353 - - Ở 40oC 2,206 2,270 2,204 2,286 2,470 2,305 Tỷ lệ chế biến (% thể tích) 28-56 7-15 15-33 11-12 2-17 14-15 Kết quả phân tích các mẫu LGO từ phân xưởng CDU trong giai đoạn nghiên cứu sản xuất thử nghiệm được trình bày tại bảng 3.\n\nBảng 3.\n\nKết quả phân tích một số chỉ tiêu chất lượng của mẫu dầu khí nhẹ.",
+    "question": "Tóm tắt cách phân loại dầu thô dựa trên độ nhớt động học và các nhóm tương ứng được nêu trong tài liệu.",
+    "answer": "Dựa trên độ nhớt động học, dầu thô được chia thành 4 nhóm: nhóm độ nhớt thấp gồm Sư Tử Đen, Bonny Light và Sokol; nhóm độ nhớt trung bình gồm Bạch Hổ; nhóm độ nhớt cao gồm Heavy Bạch Hổ và Ruby. Tiêu chuẩn áp dụng cho cách phân loại này là ASTM D445.",
+    "label": "mixed_hallucination",
+    "span_label": [
+      {
+        "span": "4 nhóm",
+        "label": "contradicted",
+        "diagnosis": "numerical_distortion",
+        "evidence": "Dựa trên độ nhớt động học có thể chia các loại dầu thô chế biến thành 3 nhóm",
+        "repair_action": "replace_span"
+      },
+      {
+        "span": "Tiêu chuẩn áp dụng cho cách phân loại này là ASTM D445.",
+        "label": "unsupported",
+        "diagnosis": "unsupported_addition",
+        "evidence": null,
+        "repair_action": "delete_claim"
+      }
+    ],
+    "fixed_answer": "Dựa trên độ nhớt động học, dầu thô được chia thành 3 nhóm: độ nhớt thấp gồm Sư Tử Đen, Bonny Light và Sokol; độ nhớt trung bình gồm Bạch Hổ; độ nhớt cao gồm Heavy Bạch Hổ và Ruby."
+  }
+]
