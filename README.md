@@ -138,11 +138,11 @@ Top test-split results reported in the ViHDR paper (%):
 If you use **ViHDR** in your research, please cite:
 
 ```bibtex
-@inproceedings{pham2026vihdr,
-  title     = {{ViHDR}: A {Vietnamese} Benchmark for Context-Grounded Hallucination Diagnosis and Repair},
-  author    = {Pham, Trang Hong and Ho, Ngoc Nhu-Hong and Huynh, Tin Van and Nguyen, Kiet Van},
-  year      = {2026},
-  url       = {https://github.com/hongngoc1210/ViHDR}
+@misc{pham2026vihdr,
+  title        = {{ViHDR}: A {Vietnamese} Benchmark for Context-Grounded Hallucination Diagnosis and Repair},
+  author       = {Pham, Trang Hong and Ho, Ngoc Nhu-Hong and Huynh, Tin Van and Nguyen, Kiet Van},
+  year         = {2026},
+  howpublished = {\url{https://github.com/hongngoc1210/ViHDR}}
 }
 ```
 
