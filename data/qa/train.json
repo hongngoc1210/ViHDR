@@ -7869,10 +7869,6 @@
         "span": "không quá 05 năm",
         "label": "contradicted",
         "evidence": "Thời gian đạt giải không quá 03 năm tính tới thời điểm xét tuyển.",
-        "evidence_offset": [
-          536,
-          601
-        ],
         "diagnosis": "circumstance_error",
         "repair_action": "replace_span"
       },
@@ -46871,10 +46867,6 @@
         "span": "hơn 392 ha",
         "label": "contradicted",
         "evidence": "Toàn tỉnh Cao Bằng ghi nhận hơn 382 ha lúa, ngô và cây trồng bị ngập úng.",
-        "evidence_offset": [
-          201,
-          274
-        ],
         "diagnosis": "numerical_distortion",
         "repair_action": "replace_span"
       }
@@ -87938,10 +87930,6 @@
     "span_label": [
       {
         "span": "Thủ trưởng đơn vị có tư cách pháp nhân",
-        "span_offset": [
-          102,
-          140
-        ],
         "label": "contradicted",
         "evidence": "Thủ trưởng đơn vị không có tư cách pháp nhân được Viện trưởng Viện kiểm sát nhân dân tối cao ủy quyền và Thủ trưởng đơn vị có tư cách pháp nhân thuộc Viện kiểm sát nhân dân tối cao thành lập Hội đồng Thi đua - Khen thưởng đơn vị, Hội đồng tham mưu cho Thủ trưởng đơn vị về công tác thi đua, khen thưởng.",
         "diagnosis": "predicate_error",
@@ -111167,10 +111155,6 @@
         "span": "nữ tính và dịu dàng",
         "label": "contradicted",
         "evidence": "Người đẹp thường kết hợp trang phục ngắn với boots cổ dài, tạo vẻ năng động và sành điệu.",
-        "evidence_offset": [
-          0,
-          89
-        ],
         "diagnosis": "predicate_error",
         "repair_action": "replace_span"
       }
@@ -185384,10 +185368,6 @@
         "span": "mảnh bom",
         "label": "contradicted",
         "evidence": "Khi mở một tấm tăng chứa hài cốt bên trong, ngoài các mảnh xưởng, đội quy tập còn tìm thấy thắt lưng, dây thừng, mảnh đạn, túi vải.",
-        "evidence_offset": [
-          186,
-          317
-        ],
         "diagnosis": "entity_substitution",
         "repair_action": "replace_span"
       }

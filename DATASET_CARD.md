@@ -61,7 +61,6 @@
 
 - **Education in SUM:** Education has fewer SUM instances (725; 5.13%) because collected Vietnamese educational source materials frequently contain short notices, fragmented lists, and tabular structures, limiting coherent self-contained passages suitable for summarization.
 - **Span-entry counting unit:** Diagnosis and repair counts refer to exported span annotation entries (`span_label`), which may differ from distinct textual intervals or atomic claims when multiple annotations overlap.
-- **Optional QA offset keys:** Six legacy QA span entries (5 in `qa/train.json`, 1 in `qa/test.json`) retain optional `span_offset` or `evidence_offset` metadata from construction. These optional fields are preserved in the release.
 
 ---
 

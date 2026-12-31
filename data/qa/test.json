@@ -19209,10 +19209,6 @@
     "span_label": [
       {
         "span": "văn bản chấp thuận của Bộ Tài chính",
-        "span_offset": [
-          59,
-          94
-        ],
         "label": "contradicted",
         "evidence": "Đối với việc phát hành cổ phiếu của tổ chức tín dụng, hồ sơ phải có văn bản chấp thuận của Ngân hàng Nhà nước Việt Nam về đề nghị tăng vốn điều lệ theo quy định của pháp luật về các tổ chức tín dụng.",
         "diagnosis": "entity_substitution",
