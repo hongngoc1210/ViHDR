@@ -21283,8 +21283,8 @@
     "doc_id": "medical_vjst_58760",
     "domain": "medical",
     "content": "Đặt vấn đề Từ lâu, DC đã được sử dụng rộng rãi như một loại rau gia vị giúp kích thích tiêu hóa, tăng thêm mùi vị món ăn, tạo cảm giác ngon miệng. Theo Đông y, DC có vị cay, tính hơi lạnh, giúp thanh nhiệt giải độc cho cơ thể, lợi tiểu, sát trùng. Chính vì vậy, trong các tài liệu y học cổ truyền cũng đã lưu lại nhiều tác dụng quý từ DC.",
-    "question": "Theo Đông y, tác dụng thanh nhiệt giải độc của dưa chuột giúp ích như thế nào cho cơ thể?",
-    "answer": "Theo Đông y, dưa chuột có vị cay, tính hơi nóng, giúp thanh nhiệt giải độc cho cơ thể.",
+    "question": "Theo Đông y, tác dụng thanh nhiệt giải độc của DC giúp ích như thế nào cho cơ thể?",
+    "answer": "Theo Đông y, DC có vị cay, tính hơi nóng, giúp thanh nhiệt giải độc cho cơ thể.",
     "label": "intrinsic_hallucination",
     "span_label": [
       {
@@ -21295,7 +21295,7 @@
         "repair_action": "replace_span"
       }
     ],
-    "fixed_answer": "Theo Đông y, dưa chuột có tác dụng thanh nhiệt, giải độc cho cơ thể."
+    "fixed_answer": "Theo Đông y, DC có tác dụng thanh nhiệt, giải độc cho cơ thể."
   },
   {
     "qa_id": "education_vinhuni_93842_chunk4__qa1",
